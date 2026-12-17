@@ -10,7 +10,7 @@ The project scans nearby Wi-Fi networks and displays their information on a 0.96
 
 ## Project Preview
 
-![IMG_0953](https://github.com/user-attachments/assets/d125819f-0120-4029-be7f-244905deeb1e)
+![project-preview](https://github.com/user-attachments/assets/d125819f-0120-4029-be7f-244905deeb1e)
 
 ![Project Preview](images/project-preview.jpg)
 
