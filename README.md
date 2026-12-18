@@ -56,9 +56,9 @@ The project scans nearby Wi-Fi networks and displays their information on a 0.96
 
 ## User Interface
 
-<!-- Add a photo of the OLED displaying the network list -->
+Click the thumbnail to watch the Wi-Fi Mapper's network browser in action.
 
-![Network Browser](images/network-browser.jpg)
+[![ESP32-S3 Wi-Fi Mapper Demo](https://img.youtube.com/vi/GjyiGEFbayU/hqdefault.jpg)](https://www.youtube.com/shorts/GjyiGEFbayU)
 
 The interface allows you to:
 
