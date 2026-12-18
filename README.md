@@ -39,12 +39,6 @@ The project scans nearby Wi-Fi networks and displays their information on a 0.96
 | 220Ω resistors | LED current limiting |
 | Breadboard and jumper wires | Prototyping and connections |
 
-## Wiring
-
-<!-- Add a clear photo of your wiring here -->
-
-![Hardware Wiring](images/wiring.jpg)
-
 ### Pin Configuration
 
 | Component | ESP32-S3 GPIO |
