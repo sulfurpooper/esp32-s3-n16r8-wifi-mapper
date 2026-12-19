@@ -1,6 +1,6 @@
 # ESP32-S3 N16R8 WiFi Mapper
 
-Please don't forget that i'm not a developer nor an engineer. I'm just a curious dude trying to learn new things to have the future i yearn for.
+**Please don't forget that i'm not a developer nor an engineer. I'm just a curious dude trying to learn new things to have the future i yearn for.**
 
 A portable Wi-Fi signal mapping and monitoring project built around the ESP32-S3 N16R8.
 
