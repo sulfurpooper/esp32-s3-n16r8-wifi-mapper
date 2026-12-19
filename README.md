@@ -10,8 +10,6 @@ The project scans nearby Wi-Fi networks and displays their information on a 0.96
 
 ## Project Preview
 
-
-
 ![Project Preview](https://raw.githubusercontent.com/sulfurpooper/esp32-s3-n16r8-wifi-mapper/main/images/IMG_0953.jpg)
 
 *A portable ESP32-S3 Wi-Fi mapper.*
@@ -68,9 +66,7 @@ The interface allows you to:
 4. Enable or disable automatic scanning.
 5. Trigger a manual scan.
 
-<!-- Add a photo of the network details screen -->
-
-![Network Details](images/network-details.jpg)
+![Project Preview](https://raw.githubusercontent.com/sulfurpooper/esp32-s3-n16r8-wifi-mapper/main/images/IMG_0966.jpg)
 
 ## Signal Strength
 
