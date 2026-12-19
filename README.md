@@ -1,5 +1,7 @@
 # ESP32-S3 N16R8 WiFi Mapper
 
+Please don't forget that i'm not a developer nor an engineer. I'm just a curious dude trying to learn new things to have the future i yearn for.
+
 A portable Wi-Fi signal mapping and monitoring project built around the ESP32-S3 N16R8.
 
 The project scans nearby Wi-Fi networks and displays their information on a 0.96" OLED screen. Using a rotary encoder, you can navigate detected networks, inspect their signal strength, and trigger manual or automatic scans.
