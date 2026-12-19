@@ -131,6 +131,8 @@ Future improvements may include:
 - Better interface animations.
 - Portable enclosure design.
 
+[![ESP32-S3 Wi-Fi Mapper Demo](https://img.youtube.com/vi/A-UyQChRqXo/hqdefault.jpg)]([https://www.youtube.com/shorts/A-UyQChRqXo])
+
 ## Disclaimer
 
 This project is intended for educational purposes and passive Wi-Fi monitoring.
